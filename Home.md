@@ -1,1 +1,0 @@
-Welcome to the sense-search-components wiki where you can find more detailed instructions on how to implement the Search Components as well as planned improvements.
